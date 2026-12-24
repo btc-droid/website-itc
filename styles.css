@@ -1393,6 +1393,11 @@ button {
 }
 
 /* Foto anggota asli di dalam pil daftar anggota */
+.person picture {
+  display: inline-flex;
+  flex: none;
+}
+
 .person__photo {
   width: 34px;
   height: 34px;
