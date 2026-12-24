@@ -1392,6 +1392,16 @@ button {
   white-space: nowrap;
 }
 
+/* Foto anggota asli di dalam pil daftar anggota */
+.person__photo {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #12101c;
+  box-shadow: 0 0 0 2px rgb(var(--accent-rgb) / 0.55);
+}
+
 /* ==========================================================================
    Kegiatan
    ========================================================================== */
