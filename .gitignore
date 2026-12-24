@@ -1,0 +1,5 @@
+# Folder kerja lokal (skrip build, screenshot, cache) tidak perlu ikut ke GitHub
+.workbuddy-ai/
+node_modules/
+.DS_Store
+Thumbs.db
